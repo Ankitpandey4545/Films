@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+ <defs><linearGradient id="gold" x1="50" y1="60" x2="440" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE58A"/><stop offset=".28" stop-color="#D8A928"/><stop offset=".52" stop-color="#FFF0A8"/><stop offset=".76" stop-color="#B98312"/><stop offset="1" stop-color="#F5D46B"/></linearGradient></defs>
+ <path d="M52 75 436 14l16 76-385 62-15-77Z" fill="url(#gold)" stroke="#FFE58A" stroke-width="5"/>
+ <path d="m99 68 35-6 29 61-35 6-29-61Zm90-15 35-6 29 61-35 6-29-61Zm90-15 35-6 29 61-35 6-29-61Zm90-15 35-6 29 61-35 6-29-61Z" fill="#17130A"/>
+ <path d="M49 133h57l145 139 146-159 57-9v327h-74V248L253 365 123 242v189H49V133Z" fill="url(#gold)" stroke="#FFF0A8" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M123 199v162l45-44V242l-45-43Zm257-21v165l74-76v-88l-74-1Z" fill="#090909"/>
+ <path d="m46 401 353-267 59 54-353 267-59-54Z" fill="#090909" stroke="url(#gold)" stroke-width="6"/>
+ <text x="96" y="404" transform="rotate(-37 96 404)" fill="url(#gold)" font-family="Arial,sans-serif" font-size="31" letter-spacing="2">Mukesh Production</text>
+</svg>
